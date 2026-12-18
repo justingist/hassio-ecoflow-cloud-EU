@@ -6,3 +6,6 @@ jsonpath-ng>=1.7.0
 ruff>=0.14.10
 mypy>=1.19.1
 types-protobuf==6.32.1.20251210
+
+h11>=0.16.0 # transitive dependency pinned by Aikido Autofix to remediate a vulnerability
+jinja2>=3.1.6 # transitive dependency pinned by Aikido Autofix to remediate a vulnerability
